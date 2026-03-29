@@ -22,11 +22,11 @@ your_project/
 ├── gui.py
 ├── main.py
 ├── Stopword-List.txt
-├── speeches/
+├── Trumpspeeches/
 │   ├── speech_0.txt
 │   ├── speech_1.txt
 │   └── ... (all 56 speeches)
-└── indexes/          ← auto-created when you build
+└── SavedIndex         
 ```
 
 ### 2. Install Requirements
@@ -39,27 +39,10 @@ pip install -r requirements.txt
 
 ## Running
 
-### GUI Mode (Recommended — gets bonus marks)
+### GUI Mode 
 ```bash
 python main.py --gui
 ```
-
-Or with explicit paths:
-```bash
-python main.py --gui --speeches ./speeches --stopwords ./Stopword-List.txt
-```
-
-### CLI Mode
-```bash
-python main.py --speeches ./speeches --stopwords ./Stopword-List.txt
-```
-
-### Force rebuild of indexes
-```bash
-python main.py --rebuild --speeches ./speeches
-```
-
----
 
 ## Query Syntax
 
@@ -108,10 +91,3 @@ python main.py --rebuild --speeches ./speeches
 In the GUI, go to the **Gold Standard** tab, point it to `Querry_List.txt`,
 and click **Run All** to evaluate all 10 example queries and see
 precision/recall against the gold standard.
-
----
-
-## Notes
-- When you get the remaining speeches (up to speech_55.txt), just place them
-  in the `speeches/` folder and rebuild the indexes. No code changes needed.
-- The system auto-loads saved indexes if they exist, saving rebuild time.
